@@ -1,54 +1,53 @@
 {
-  "updated_at": "2026-12-06 02:58 UTC",
+  "updated_at": "2026-12-07 03:00 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "essence": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-      "full_body": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "essence": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "full_body": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
       "sentences": [
-        "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party.",
-        "Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-        "And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
+        "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom.",
+        "The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]"
       ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
     },
     {
       "id": "art_2",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "essence": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted.",
-      "full_body": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. It eventually added some actual features, but […]",
+      "title": "Apple could build an App Store for AI agents",
+      "essence": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+      "full_body": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
       "sentences": [
-        "A decade after it originally shut down, Yo is back.",
-        "In 2014, one of the silliest apps ever created, Yo, debuted.",
-        "It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back.",
-        "It eventually added some actual features, but […]"
+        "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
+        "There had been speculation that those third-party extensions could get their own section of the App Store.",
+        "But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
       ],
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
       "id": "art_3",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "essence": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one.",
-      "full_body": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
+      "title": "The uncredited father of the CD has died",
+      "essence": "Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops.",
+      "full_body": "Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
       "sentences": [
-        "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change.",
-        "If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one.",
-        "When you show up in the new match, there will be a […]"
+        "Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964.",
+        "He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops.",
+        "Unlike CDs, his version of optical music storage would have […]"
       ],
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
     },
     {
       "id": "art_4",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "essence": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
-      "full_body": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "title": "YouTube is demonetizing AI music",
+      "essence": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+      "full_body": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
       "sentences": [
-        "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
-        "These flaws are baked into the mathematics of our current cryptographic systems.",
-        "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+        "YouTube is demonetizing AI-generated music across its platforms.",
+        "The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+        "It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices.",
+        "YouTube already had likeness detection for videos, […]"
       ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     }
   ]
 }
