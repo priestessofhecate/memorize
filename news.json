@@ -1,50 +1,52 @@
 {
-  "updated_at": "2026-12-11 11:24 UTC",
+  "updated_at": "2026-12-12 11:43 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "essence": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
-      "full_body": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "essence": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "full_body": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
       "sentences": [
-        "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
-        "But it appears the company has thought better of that. […]"
+        "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+        "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
       ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     },
     {
       "id": "art_2",
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "essence": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
-      "full_body": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "essence": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster.",
+      "full_body": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
       "sentences": [
-        "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]"
+        "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.",
+        "While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster.",
+        "They advertise a 4.4x increase […]"
       ],
-      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
     },
     {
       "id": "art_3",
-      "title": "Fallout season 3 streams in the summer",
-      "essence": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store.",
-      "full_body": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of characters all in very different […]",
+      "title": "Matic is making a robot with arms",
+      "essence": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+      "full_body": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
       "sentences": [
-        "It's looking like a post-apocalyptic summer in 2027.",
-        "Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store.",
-        "It's less than a minute long, but the clip shows the main cast of characters all in very different […]"
+        "The company behind my favorite robot vacuum is making a robot housekeeper.",
+        "A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]"
       ],
-      "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
     },
     {
       "id": "art_4",
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "essence": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise.",
-      "full_body": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "essence": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
+      "full_body": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
       "sentences": [
-        "BioShock is back in a big way.",
-        "At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise.",
-        "Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]"
+        "Gift-giving isn't just about grabbing something solid under a determined spending limit.",
+        "It's an expression of love, a way to show someone how well you really know them.",
+        "That doesn't mean you have to do it all on your own, though.",
+        "Sometimes you just need a push in the right direction to get things rolling. […]"
       ],
-      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
     }
   ]
 }
