@@ -1,51 +1,53 @@
 {
-  "updated_at": "2026-12-13 09:26 UTC",
+  "updated_at": "2026-12-14 09:51 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "essence": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-      "full_body": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "essence": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+      "full_body": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
       "sentences": [
-        "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-        "In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+        "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
+        "Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]"
       ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
     },
     {
       "id": "art_2",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "essence": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
-      "full_body": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "essence": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+      "full_body": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
       "sentences": [
-        "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner.",
-        "In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches.",
-        "To test the candidates below, I installed and removed Switch 2 screen protectors […]"
+        "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck.",
+        "Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]"
       ],
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
     },
     {
       "id": "art_3",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "essence": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-      "full_body": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "title": "My favorite albums of 2026",
+      "essence": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
+      "full_body": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
       "sentences": [
-        "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
-        "In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+        "Every year I sit down and put together a list of my personal favorite albums.",
+        "It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
+        "So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026.",
+        "The year was definitely […]"
       ],
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
     },
     {
       "id": "art_4",
-      "title": "Ledger tells Taproot users to move funds",
-      "essence": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-      "full_body": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "essence": "Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.",
+      "full_body": "Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
       "sentences": [
-        "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable.",
-        "In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]"
+        "Sega is asking the public which classic franchise it should bring back.",
+        "The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.",
+        "The page reads: SEGA has created countless titles in its storied history.",
+        "SEGA Universe brings these games […]"
       ],
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
     }
   ]
 }
