@@ -1,53 +1,51 @@
 {
-  "updated_at": "2026-12-14 09:51 UTC",
+  "updated_at": "2026-12-15 15:55 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "essence": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
-      "full_body": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+      "title": "The Dia browser is going all in on the split screen",
+      "essence": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned?",
+      "full_body": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
       "sentences": [
-        "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
-        "Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]"
+        "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years.",
+        "You know what they've learned?",
+        "\"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says.",
+        "\"And I think people hate it more than anything.\" That might sound like it puts an AI […]"
       ],
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai"
     },
     {
       "id": "art_2",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "essence": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
-      "full_body": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "essence": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal […]",
+      "full_body": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal […]",
       "sentences": [
-        "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck.",
-        "Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]"
+        "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc.",
+        "After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal […]"
       ],
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
     },
     {
       "id": "art_3",
-      "title": "My favorite albums of 2026",
-      "essence": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
-      "full_body": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "essence": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]",
+      "full_body": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]",
       "sentences": [
-        "Every year I sit down and put together a list of my personal favorite albums.",
-        "It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
-        "So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026.",
-        "The year was definitely […]"
+        "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week.",
+        "In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]"
       ],
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
     },
     {
       "id": "art_4",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "essence": "Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.",
-      "full_body": "Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "essence": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving […]",
+      "full_body": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving […]",
       "sentences": [
-        "Sega is asking the public which classic franchise it should bring back.",
-        "The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.",
-        "The page reads: SEGA has created countless titles in its storied history.",
-        "SEGA Universe brings these games […]"
+        "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year.",
+        "Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving […]"
       ],
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening"
     }
   ]
 }
