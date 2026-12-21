@@ -1,51 +1,55 @@
 {
-  "updated_at": "2026-12-20 00:30 UTC",
+  "updated_at": "2026-12-21 00:55 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "essence": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
-      "full_body": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "essence": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
+      "full_body": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
       "sentences": [
-        "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift.",
-        "Fortunately, that’s not the case.",
-        "Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]"
+        "Gift-giving isn't just about grabbing something solid under a determined spending limit.",
+        "It's an expression of love, a way to show someone how well you really know them.",
+        "That doesn't mean you have to do it all on your own, though.",
+        "Sometimes you just need a push in the right direction to get things rolling. […]"
       ],
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
     },
     {
       "id": "art_2",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "essence": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-      "full_body": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "essence": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
+      "full_body": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
       "sentences": [
-        "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder.",
-        "Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]"
+        "The best Sonos headphones you can buy are the $449 Ace Ultra.",
+        "They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
+        "Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]"
       ],
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
     },
     {
       "id": "art_3",
-      "title": "The year AI got better, and the backlash got worse",
-      "essence": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-      "full_body": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "title": "The US is supercharging car dependency",
+      "essence": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J.",
+      "full_body": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
       "sentences": [
-        "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
-        "And we had a lot to cover.",
-        "This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+        "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world.",
+        "For more on the costs of car ownership, follow Andrew J.",
+        "The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET.",
+        "Opt in for The Stepback here.",
+        "The Stepback is taking next Sunday off for the […]"
       ],
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
     },
     {
       "id": "art_4",
-      "title": "Of course AI can’t make GTA VI",
-      "essence": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-      "full_body": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "essence": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+      "full_body": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
       "sentences": [
-        "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
-        "Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]"
+        "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+        "If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up."
       ],
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     }
   ]
 }
