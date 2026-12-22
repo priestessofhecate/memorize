@@ -1,55 +1,50 @@
 {
-  "updated_at": "2026-12-21 00:55 UTC",
+  "updated_at": "2026-12-22 03:01 UTC",
   "articles": [
     {
       "id": "art_1",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "essence": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
-      "full_body": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "essence": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "full_body": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
       "sentences": [
-        "Gift-giving isn't just about grabbing something solid under a determined spending limit.",
-        "It's an expression of love, a way to show someone how well you really know them.",
-        "That doesn't mean you have to do it all on your own, though.",
-        "Sometimes you just need a push in the right direction to get things rolling. […]"
+        "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+        "The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
       ],
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
     },
     {
       "id": "art_2",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "essence": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
-      "full_body": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "essence": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight.",
+      "full_body": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
       "sentences": [
-        "The best Sonos headphones you can buy are the $449 Ace Ultra.",
-        "They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
-        "Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]"
+        "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.",
+        "The Senate's 73-25 vote came early Sunday morning, not long after midnight.",
+        "President Donald Trump is expected to […]"
       ],
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
     },
     {
       "id": "art_3",
-      "title": "The US is supercharging car dependency",
-      "essence": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J.",
-      "full_body": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "essence": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+      "full_body": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
       "sentences": [
-        "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world.",
-        "For more on the costs of car ownership, follow Andrew J.",
-        "The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET.",
-        "Opt in for The Stepback here.",
-        "The Stepback is taking next Sunday off for the […]"
+        "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1.",
+        "As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]"
       ],
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
     },
     {
       "id": "art_4",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "essence": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
-      "full_body": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "essence": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
+      "full_body": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
       "sentences": [
-        "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-        "If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up."
+        "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.",
+        "The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]"
       ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
     }
   ]
 }
