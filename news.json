@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-26 02:02 UTC",
+  "updated_at": "2026-12-27 01:12 UTC",
   "articles": [
     {
       "id": "art_1",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "essence": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "full_body": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "sentences": [
+        "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
+        "Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]"
+      ],
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    },
+    {
+      "id": "art_2",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "essence": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+      "full_body": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+      "sentences": [
+        "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
+        "I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]"
+      ],
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+    },
+    {
+      "id": "art_3",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
       "essence": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
       "full_body": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
@@ -15,7 +37,7 @@
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
     },
     {
-      "id": "art_2",
+      "id": "art_4",
       "title": "Jensen Huang and the dark side of the founder myth",
       "essence": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
       "full_body": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
@@ -24,30 +46,6 @@
         "But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
       ],
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-    },
-    {
-      "id": "art_3",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "essence": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
-      "full_body": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-      "sentences": [
-        "Volkswagen Group is in crisis right now.",
-        "The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
-        "Some have even questioned whether it will live to see its 90th anniversary next year.",
-        "Given this is a corporation that breezed through Dieselgate and […]"
-      ],
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
-    },
-    {
-      "id": "art_4",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "essence": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
-      "full_body": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
-      "sentences": [
-        "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-        "OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September."
-      ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     }
   ]
 }
