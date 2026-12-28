@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-27 01:12 UTC",
+  "updated_at": "2026-12-28 01:57 UTC",
   "articles": [
     {
       "id": "art_1",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "essence": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it.",
+      "full_body": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+      "sentences": [
+        "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid.",
+        "I mean, just look at it.",
+        "Well, I now have an almost-three-year-old who loves music.",
+        "My son has been spending a lot of time with the latest generation of Yoto's music player since it […]"
+      ],
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+    },
+    {
+      "id": "art_2",
+      "title": "How China’s EVs became an existential threat to the US",
+      "essence": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
+      "full_body": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+      "sentences": [
+        "Few people have watched the global auto industry transform from as close range as Michael Dunne.",
+        "The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes.",
+        "After studying the languages of China in college, Michael Dunne moved there in […]"
+      ],
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+    },
+    {
+      "id": "art_3",
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "essence": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
       "full_body": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
@@ -13,7 +38,7 @@
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
     },
     {
-      "id": "art_2",
+      "id": "art_4",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "essence": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
       "full_body": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
@@ -22,30 +47,6 @@
         "I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]"
       ],
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
-    },
-    {
-      "id": "art_3",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "essence": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
-      "full_body": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "sentences": [
-        "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks.",
-        "Adam Mosseri, Meta's head of Instagram, was the author of the post.",
-        "He and his friends, it said, had been working on a \"dialed\" Negroni recipe.",
-        "For the uninitiated, a Negroni is a famously simple cocktail. […]"
-      ],
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-    },
-    {
-      "id": "art_4",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "essence": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "full_body": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "sentences": [
-        "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-        "But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
-      ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   ]
 }
